@@ -1,7 +1,7 @@
 # Processos Estocásticos: Trabalhos Computacionais
 
 Engenharia de Computação, UFC. Prof. Dr. Guilherme de Alencar Barreto. Semestre 2026.2.
-Aluno: Lucca Dall'Olio.
+Aluno: Lucca Dallolio.
 
 | TC | Tema | Notebook |
 |---|---|---|
