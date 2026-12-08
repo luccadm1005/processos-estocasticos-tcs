@@ -12,6 +12,8 @@ A análise dos resultados e as conclusões são de autoria própria.
 ## TC1
 - Item 4 (código): estrutura do notebook; simulação do AR(2) (laço explícito e `lfilter`); checagem de estacionariedade; média e variância amostrais e teóricas; gráficos com `plot` e `stem`.
 - Item 2 (equações): equações em LaTeX do modelo AR(2), da condição de estacionariedade e da variância teórica.
+- Item 4 (código): resposta ao impulso, Monte Carlo do erro da média e comparação conjunto × tempo (Seções 3.1 a 3.3).
+- Item 1 (texto): organização e correção das discussões das Tarefas 1 e 2, a partir das respostas do aluno; o aluno revisou e aprovou.
 
 ## TC2
 - (preencher ao longo do trabalho)
