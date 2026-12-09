@@ -17,6 +17,7 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 4 (código): Monte Carlo da assimetria e da curtose (Seção 5.1); Yule-Walker com `toeplitz` e conferência por Monte Carlo (Tarefa 5); resíduos, FAC com faixa de 95%, histograma e dispersão medido × predito (Tarefa 6).
 - Item 1 (texto): organização e correção das discussões das Tarefas 3 e 4, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 1 (texto): organização e correção das discussões das Tarefas 1 e 2, a partir das respostas do aluno; o aluno revisou e aprovou.
+- Item 4 (código) e Item 2 (equações e tabela): células da Tarefa 7 (geração dos dados de teste com outliers, detector por limiar no resíduo, métricas, análise dos falsos positivos e curva de variação do limiar), com as escolhas de interpretação do enunciado aprovadas pelo aluno.
 
 ## TC2
 - (preencher ao longo do trabalho)
