@@ -14,6 +14,8 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 2 (equações): equações em LaTeX do modelo AR(2), da condição de estacionariedade e da variância teórica.
 - Item 4 (código): resposta ao impulso, Monte Carlo do erro da média e comparação conjunto × tempo (Seções 3.1 a 3.3).
 - Item 4 (código): FAC normalizada e não normalizada (Eq. 38), FAC teórica do AR(2) por recursão, histograma com a gaussiana teórica, gráfico Q-Q, assimetria e curtose (Tarefas 3 e 4).
+- Item 4 (código): Monte Carlo da assimetria e da curtose (Seção 5.1); Yule-Walker com `toeplitz` e conferência por Monte Carlo (Tarefa 5); resíduos, FAC com faixa de 95%, histograma e dispersão medido × predito (Tarefa 6).
+- Item 1 (texto): organização e correção das discussões das Tarefas 3 e 4, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 1 (texto): organização e correção das discussões das Tarefas 1 e 2, a partir das respostas do aluno; o aluno revisou e aprovou.
 
 ## TC2
