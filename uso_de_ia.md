@@ -20,6 +20,8 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 1 (texto): organização e correção das discussões das Tarefas 5 e 6, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 4 (código) e Item 2 (equações): dedução das equações de Yule-Walker (Seção 6) e contraexemplo AR(1) na FAC dos resíduos (Seção 7.1).
 - Item 4 (código): detector com substituição do valor anômalo pela previsão (Seção 8.3), sugerido pelo tutor e aprovado pelo aluno.
+- Item 1 (texto): organização e correção da discussão da Tarefa 7, a partir das respostas do aluno; o aluno revisou e aprovou.
+- Item 2 (equações): dedução da média e da variância teóricas do AR(2) (Seção 1).
 - Item 4 (código) e Item 2 (equações e tabela): células da Tarefa 7 (geração dos dados de teste com outliers, detector por limiar no resíduo, métricas, análise dos falsos positivos e curva de variação do limiar), com as escolhas de interpretação do enunciado aprovadas pelo aluno.
 
 ## TC2
