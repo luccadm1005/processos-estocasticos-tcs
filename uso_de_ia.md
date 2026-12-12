@@ -22,6 +22,7 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 4 (código): detector com substituição do valor anômalo pela previsão (Seção 8.3), sugerido pelo tutor e aprovado pelo aluno.
 - Item 1 (texto): organização e correção da discussão da Tarefa 7, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 2 (equações): dedução da média e da variância teóricas do AR(2) (Seção 1).
+- Item 1 (texto): organização e correção da introdução e da fundamentação teórica (Seção 1), a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 4 (código) e Item 2 (equações e tabela): células da Tarefa 7 (geração dos dados de teste com outliers, detector por limiar no resíduo, métricas, análise dos falsos positivos e curva de variação do limiar), com as escolhas de interpretação do enunciado aprovadas pelo aluno.
 
 ## TC2
