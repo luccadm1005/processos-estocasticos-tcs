@@ -33,4 +33,5 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 4 (código): análise de robustez do melhor filtro com potência de ruído variável e L fixo/reotimizado (Tarefa 5).
 
 ## TC3
-- (preencher ao longo do trabalho)
+- Item 4 (código): estrutura do notebook; simulação do sinal, gráfico do trecho inicial com referência contínua e envoltória, FAC com envoltória teórica (itens 1.1 e 1.2).
+- Item 2 (equações): definição do sinal e da FAC.
