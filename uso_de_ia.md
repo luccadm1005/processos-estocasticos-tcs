@@ -29,7 +29,7 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 4 (código): estrutura do notebook; leitura do áudio (download automático do repositório), propriedades do sinal, espectro de energia, geração do ruído gaussiano, SNR e gráficos (Tarefas 1 e 2). Conversão .ogg → .wav com ffmpeg.
 - Item 2 (equações): modelo do sinal ruidoso e definição da SNR.
 - Item 4 (código): normalização da voz pela potência e Seção 2.1 (comparação com filtro passa-baixa ideal); suavização exponencial e média móvel centrada com busca em grade, resposta em frequência e comparação (Tarefas 3 e 4).
-- Item 1 (texto): organização e correção das discussões das Tarefas 1 a 4, a partir das respostas do aluno; o aluno revisou e aprovou.
+- Item 1 (texto): organização e correção das discussões das Tarefas 1 a 5 e da introdução, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 4 (código): análise de robustez do melhor filtro com potência de ruído variável e L fixo/reotimizado (Tarefa 5).
 
 ## TC3
