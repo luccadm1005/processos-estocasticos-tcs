@@ -26,7 +26,8 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 4 (código) e Item 2 (equações e tabela): células da Tarefa 7 (geração dos dados de teste com outliers, detector por limiar no resíduo, métricas, análise dos falsos positivos e curva de variação do limiar), com as escolhas de interpretação do enunciado aprovadas pelo aluno.
 
 ## TC2
-- (preencher ao longo do trabalho)
+- Item 4 (código): estrutura do notebook; leitura do áudio (download automático do repositório), propriedades do sinal, espectro de energia, geração do ruído gaussiano, SNR e gráficos (Tarefas 1 e 2). Conversão .ogg → .wav com ffmpeg.
+- Item 2 (equações): modelo do sinal ruidoso e definição da SNR.
 
 ## TC3
 - (preencher ao longo do trabalho)
