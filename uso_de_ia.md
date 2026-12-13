@@ -40,3 +40,4 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 4 (código) e Item 2 (equações): geração do ruído branco gaussiano, SNR e gráfico do trecho ruidoso (item 2.1); gravação dos áudios WAV com escala comum (item 2.2).
 - Item 1 (texto) e Item 2 (equações): organização e correção da discussão do item 1.3 e formatação da demonstração do item 1.4, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 4 (código): busca em grade dos filtros passa-baixa, resposta em frequência, passa-faixa extra para comparação e áudio filtrado (item 2.3); FAC e DEP do sinal ruidoso (item 2.4).
+- Item 1 (texto): organização e correção das discussões dos itens 2.1 a 2.4, a partir das respostas do aluno (respostas curtas e de múltipla escolha); o aluno revisou e aprovou.
