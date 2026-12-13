@@ -37,3 +37,4 @@ A análise dos resultados e as conclusões são de autoria própria.
 - Item 2 (equações): definição do sinal e da FAC.
 - Item 1 (texto): organização e correção das discussões dos itens 1.1 e 1.2, a partir das respostas do aluno; o aluno revisou e aprovou.
 - Item 4 (código): DEP pelo periodograma com escala de potência, picos e conferência da potência total (item 1.3).
+- Item 4 (código) e Item 2 (equações): geração do ruído branco gaussiano, SNR e gráfico do trecho ruidoso (item 2.1); gravação dos áudios WAV com escala comum (item 2.2).
