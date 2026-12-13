@@ -35,3 +35,5 @@ A análise dos resultados e as conclusões são de autoria própria.
 ## TC3
 - Item 4 (código): estrutura do notebook; simulação do sinal, gráfico do trecho inicial com referência contínua e envoltória, FAC com envoltória teórica (itens 1.1 e 1.2).
 - Item 2 (equações): definição do sinal e da FAC.
+- Item 1 (texto): organização e correção das discussões dos itens 1.1 e 1.2, a partir das respostas do aluno; o aluno revisou e aprovou.
+- Item 4 (código): DEP pelo periodograma com escala de potência, picos e conferência da potência total (item 1.3).
